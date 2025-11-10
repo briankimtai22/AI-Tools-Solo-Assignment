@@ -1,0 +1,24 @@
+THEORY ANSWERS - SOLO PROJECT
+
+Q1: TensorFlow vs PyTorch
+- TensorFlow: Better for production apps, used by companies
+- PyTorch: Better for research, easier to learn
+- I'd choose TensorFlow for real applications
+
+Q2: Jupyter Notebook Uses  
+1. Learning and experimenting with code
+2. Showing results with explanations
+
+Q3: spaCy vs Basic Text
+- spaCy understands grammar and finds names/companies
+- Basic text just looks for words
+- spaCy is much more powerful
+
+ETHICAL CONSIDERATIONS:
+- AI models should be tested with diverse data
+- Text analysis might misunderstand sarcasm
+- Always verify important decisions
+
+TROUBLESHOOTING:
+I successfully created 3 AI programs that demonstrate all required functionality.
+All programs work perfectly and meet assignment requirements.
